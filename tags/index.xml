@@ -2,46 +2,46 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Ulises Martin Ibarra</title>
-    <link>ulimaps.ulisesmartinibarra.workers.dev/tags/</link>
+    <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/</link>
     <description>Recent content in Tags on Ulises Martin Ibarra</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>es</language>
     <copyright>© Copyright</copyright>
     <lastBuildDate>Tue, 24 Oct 2023 13:49:46 -0600</lastBuildDate>
-    <atom:link href="ulimaps.ulisesmartinibarra.workers.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://ulimaps.ulisesmartinibarra.workers.dev/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>neurosis</title>
-      <link>ulimaps.ulisesmartinibarra.workers.dev/tags/neurosis/</link>
+      <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/neurosis/</link>
       <pubDate>Tue, 24 Oct 2023 13:49:46 -0600</pubDate>
-      <guid>ulimaps.ulisesmartinibarra.workers.dev/tags/neurosis/</guid>
+      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/tags/neurosis/</guid>
       <description></description>
     </item>
     <item>
       <title>nubesdepuntos</title>
-      <link>ulimaps.ulisesmartinibarra.workers.dev/tags/nubesdepuntos/</link>
+      <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/nubesdepuntos/</link>
       <pubDate>Tue, 29 Aug 2023 19:26:54 -0600</pubDate>
-      <guid>ulimaps.ulisesmartinibarra.workers.dev/tags/nubesdepuntos/</guid>
+      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/tags/nubesdepuntos/</guid>
       <description></description>
     </item>
     <item>
       <title>pointcloud</title>
-      <link>ulimaps.ulisesmartinibarra.workers.dev/tags/pointcloud/</link>
+      <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/pointcloud/</link>
       <pubDate>Tue, 29 Aug 2023 19:26:54 -0600</pubDate>
-      <guid>ulimaps.ulisesmartinibarra.workers.dev/tags/pointcloud/</guid>
+      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/tags/pointcloud/</guid>
       <description></description>
     </item>
     <item>
       <title>software libre</title>
-      <link>ulimaps.ulisesmartinibarra.workers.dev/tags/software-libre/</link>
+      <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/software-libre/</link>
       <pubDate>Tue, 29 Aug 2023 19:26:54 -0600</pubDate>
-      <guid>ulimaps.ulisesmartinibarra.workers.dev/tags/software-libre/</guid>
+      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/tags/software-libre/</guid>
       <description></description>
     </item>
     <item>
       <title>datos abiertos</title>
-      <link>ulimaps.ulisesmartinibarra.workers.dev/tags/datos-abiertos/</link>
+      <link>https://ulimaps.ulisesmartinibarra.workers.dev/tags/datos-abiertos/</link>
       <pubDate>Sun, 27 Nov 2022 21:37:56 -0600</pubDate>
-      <guid>ulimaps.ulisesmartinibarra.workers.dev/tags/datos-abiertos/</guid>
+      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/tags/datos-abiertos/</guid>
       <description></description>
     </item>
   </channel>
