@@ -2,53 +2,53 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on Ulises Martin Ibarra</title>
-    <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/</link>
+    <link>https://ulisesibarra.com/categories/</link>
     <description>Recent content in Categories on Ulises Martin Ibarra</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>es</language>
     <copyright>© Copyright</copyright>
     <lastBuildDate>Fri, 23 Feb 2024 17:10:32 -0600</lastBuildDate>
-    <atom:link href="https://ulimaps.ulisesmartinibarra.workers.dev/categories/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://ulisesibarra.com/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Carrera</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/carrera/</link>
+      <link>https://ulisesibarra.com/categories/carrera/</link>
       <pubDate>Fri, 23 Feb 2024 17:10:32 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/carrera/</guid>
+      <guid>https://ulisesibarra.com/categories/carrera/</guid>
       <description></description>
     </item>
     <item>
       <title>Fotografia</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/fotografia/</link>
+      <link>https://ulisesibarra.com/categories/fotografia/</link>
       <pubDate>Sat, 27 Jan 2024 11:26:26 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/fotografia/</guid>
+      <guid>https://ulisesibarra.com/categories/fotografia/</guid>
       <description></description>
     </item>
     <item>
       <title>Personal</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/personal/</link>
+      <link>https://ulisesibarra.com/categories/personal/</link>
       <pubDate>Tue, 23 Jan 2024 09:47:34 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/personal/</guid>
+      <guid>https://ulisesibarra.com/categories/personal/</guid>
       <description></description>
     </item>
     <item>
       <title>orden</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/orden/</link>
+      <link>https://ulisesibarra.com/categories/orden/</link>
       <pubDate>Tue, 24 Oct 2023 13:49:46 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/orden/</guid>
+      <guid>https://ulisesibarra.com/categories/orden/</guid>
       <description></description>
     </item>
     <item>
       <title>eleccion del camino profesional</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/eleccion-del-camino-profesional/</link>
+      <link>https://ulisesibarra.com/categories/eleccion-del-camino-profesional/</link>
       <pubDate>Tue, 25 Jul 2023 13:58:18 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/eleccion-del-camino-profesional/</guid>
+      <guid>https://ulisesibarra.com/categories/eleccion-del-camino-profesional/</guid>
       <description></description>
     </item>
     <item>
       <title>activismo</title>
-      <link>https://ulimaps.ulisesmartinibarra.workers.dev/categories/activismo/</link>
+      <link>https://ulisesibarra.com/categories/activismo/</link>
       <pubDate>Sun, 27 Nov 2022 21:37:56 -0600</pubDate>
-      <guid>https://ulimaps.ulisesmartinibarra.workers.dev/categories/activismo/</guid>
+      <guid>https://ulisesibarra.com/categories/activismo/</guid>
       <description></description>
     </item>
   </channel>
