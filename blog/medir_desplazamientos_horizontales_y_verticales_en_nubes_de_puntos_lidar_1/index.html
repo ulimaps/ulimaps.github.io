@@ -85,7 +85,7 @@
 <p><strong>Objetivo General</strong>: Cuantificar el desplazamiento horizontal y vertical entre puntos que definen un elemento.</p>
 <p><strong>Objetivo particular</strong>: Realizar la primer parte del procedimiento: Partir un archivo de nubes de puntos en formato &ldquo;LAS&rdquo; en archivos más pequeños que contengan una sola dirección de vuelo para definir las líneas de vuelo.</p>
 <p>Las líneas de vuelo que conseguí se muestran en la siguiente figura, separada cada uno por un color:</p>
-<figure><img src="../../images/blog/museo_despues_partir_lineas1.png"/><figcaption>
+<figure><img src="/images/blog/museo_despues_partir_lineas1.png"/><figcaption>
             <h4>Cada color es una líneas de vuelo</h4>
         </figcaption>
 </figure>
@@ -133,7 +133,7 @@
 <li>Visualizar la nube de puntos.</li>
 </ol>
 <div class="highlight"><pre tabindex="0" style="color:#93a1a1;background-color:#002b36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>C:\LAStools\bin&gt;lasview.exe \nubes\terra_las\cloud_ea164a9.las</span></span></code></pre></div>
-<figure><img src="../../images/blog/museo_antes_partir_lineas1.png"/><figcaption>
+<figure><img src="/images/blog/museo_antes_partir_lineas1.png"/><figcaption>
             <h4>Visualización de puntos antes de partir archivo en líneas de vuelo</h4>
         </figcaption>
 </figure>
@@ -166,7 +166,7 @@
 <p>Un punto contenido en un archivo.LAS además de tener información sobre sus coordenadas, su point_source_ID también guarda información sobre su gps_time (tiempo GPS).</p>
 <p>Para identificar las líneas de vuelo, hay que visualizar repetidamente la nube de puntos observar cómo se va desarrollando cada línea de vuelo. Se puede hacer usando lasview con la opción &ldquo;-load_gps_time&rdquo;, para que nos permita visualizar información sobre el tiempo gps de cada punto del cual queramos saberlo. De las siguiente forma:</p>
 <div class="highlight"><pre tabindex="0" style="color:#93a1a1;background-color:#002b36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>C:\LAStools\bin&gt;lasview.exe \nubes\terra_las\cloud_ea164a9.las -load_gps_time</span></span></code></pre></div>
-<figure><img src="../../images/blog/museo_buscando_tiempo_gps_en_lineas_de_vuelo1.png"/><figcaption>
+<figure><img src="/images/blog/museo_buscando_tiempo_gps_en_lineas_de_vuelo1.png"/><figcaption>
             <h4>Buscando tiempo gps para definir líneas de vuelo</h4>
         </figcaption>
 </figure>
@@ -206,7 +206,7 @@
 </span></span><span style="display:flex;"><span>-set_point_source <span style="color:#2aa198">8</span> -odix _cut -olaz -odir \nubes\terra_las\split</span></span></code></pre></div>
 <p>Y listo, ya deben de estar las líneas de vuelo separadas en archivos .LAZ independientes, dentro de la carpeta destino, sonrientes y esperando por nosotros para ser visualizadas cual perritos alegres, tiernos y meneando sus colitas de gusto. :)</p>
 <p>Para cerciorarse de que todo está como debiera, se usa nuevamente el comando  &ldquo;lasview&rdquo;, se le da click segundario y se elige la opción de rendererizar sólo por &ldquo;flight time&rdquo;, y debería a aparecernos lo que se muestra en la imagen de aquí abajito:</p>
-<figure><img src="../../images/blog/museo_despues_partir_lineas1.png"/><figcaption>
+<figure><img src="/images/blog/museo_despues_partir_lineas1.png"/><figcaption>
             <h4>Buscando tiempo gps para definir líneas de vuelo</h4>
         </figcaption>
 </figure>
@@ -230,9 +230,9 @@
 					<nav class="nav tags">
 							<ul class="flat">
 								
-								<li><a href="../../tags/pointcloud">pointcloud</a></li>
+								<li><a href="/tags/pointcloud">pointcloud</a></li>
 								
-								<li><a href="../../tags/nubesdepuntos">nubesdepuntos</a></li>
+								<li><a href="/tags/nubesdepuntos">nubesdepuntos</a></li>
 								
 							</ul>
 					</nav>
